@@ -1,0 +1,1 @@
+{"name":"@visora/egress","version":"0.1.0","private":true,"type":"module","scripts":{"start":"node proxy.mjs","test":"node --test proxy.test.mjs"},"dependencies":{"ipaddr.js":"2.5.0"}}
